@@ -215,9 +215,3 @@ SOLID · Clean Code · Design Patterns · System Design
   orquestração de agentes e validação automatizada de entregas.
 - Aprofundando conhecimentos em Software Architecture,
   System Design, sistemas distribuídos e Cloud Computing (AWS).
-
----
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Pavanello-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-pavanello)
